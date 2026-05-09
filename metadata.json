@@ -1,0 +1,5 @@
+{
+  "name": "MicroLLM-4GB Ubuntu Edition",
+  "description": "High-performance AI interface optimized for Ubuntu Linux, designed for 4GB RAM hardware.",
+  "requestFramePermissions": []
+}
